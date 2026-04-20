@@ -1,0 +1,15 @@
+# Core ML stack
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Numerical & visualisation
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Image processing (for inference API)
+Pillow>=9.0.0
+
+# Inference API (Future Scope)
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9

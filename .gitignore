@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyTorch checkpoints (large files — regenerate with self_pruning_nn.py)
+*.pt
+*.pth
+
+# Dataset (downloaded automatically)
+data/
+
+# Generated plots (regenerate with visualize.py)
+*.png
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
